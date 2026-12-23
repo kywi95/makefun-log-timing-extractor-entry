@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty [Smallest Log Timing Extractor](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34).
 
-`main.py` reads `/input/log-timing.in` and writes `/output/log-timing.out`.
+`main.py` reads `/input/<id>.in` and writes `/output/<id>.out`.
