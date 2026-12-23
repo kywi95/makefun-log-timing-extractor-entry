@@ -1,7 +1,9 @@
 import os,re
-r=[(a,int(b))for a,b in re.findall(r"route=(\S+).*?ms=(\d+)",open("/input/log-timing.in").read())]
+n=os.listdir("/input")[0]
+s=sum(map(int,re.findall(r"took=(\d+)ms",open("/input/"+n).read())))
 os.makedirs("/output",exist_ok=True)
-open("/output/log-timing.out","w").write("".join(f"{a} {b}\n"for a,b in sorted(r)))
+open("/output/"+n[:-3]+".out","w").write(str(s)+"\n")
+
 
 
 
